@@ -1,0 +1,50 @@
+# Local stack for Bot A, Bot B, and the Overseer.
+# Bot B is started without the shared env file so it cannot see Twitch,
+# Supabase, R2, or Radar credentials. Do not add env_file to bot-b.
+
+services:
+  bot-a:
+    build:
+      context: .
+      dockerfile: services/bot-a/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: "8081"
+      SEED_PATH: supabase/seed/entities-seed.json
+    ports:
+      - "8081:8081"
+    restart: unless-stopped
+
+  bot-b:
+    build:
+      context: .
+      dockerfile: services/bot-b/Dockerfile
+    environment:
+      PORT: "8082"
+      TEMP_ROOT: /tmp/bot-b
+      WHISPER_MODEL: tiny
+      WHISPER_CACHE: /opt/whisper
+    ports:
+      - "8082:8082"
+    restart: unless-stopped
+
+  overseer:
+    build:
+      context: .
+      dockerfile: services/overseer/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: "8080"
+      BOT_B_URL: http://bot-b:8082
+      BOT_A_HEALTH_URL: http://bot-a:8081/healthz
+      SEED_PATH: supabase/seed/entities-seed.json
+    ports:
+      - "8080:8080"
+    depends_on:
+      - bot-a
+      - bot-b
+    restart: unless-stopped

@@ -1,0 +1,1243 @@
+{
+  "generated_at": "2026-12-17T19:27:34+00:00",
+  "source": "Twitch Helix GET /users (app access token), resolved live",
+  "platform": "twitch",
+  "count": 60,
+  "alt_channel_count": 2,
+  "notes": [
+    "circle is an informal grouping used to derive org_mates; 'independent' means no org_mates are listed.",
+    "rivals are known recurring public feud/ping-pong partners, used as priors for Ring 4; they are not statements of fact about any dispute.",
+    "Destiny (stevenbonnellii) is permanently banned on Twitch and does not resolve via Helix, so it is not included."
+  ],
+  "entities": [
+    {
+      "canonical_id": "ent_xqc",
+      "display_name": "xQc",
+      "twitch_login": "xqc",
+      "twitch_user_id": "71092938",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/xqc-profile_image-9298dca608632101-300x300.jpeg",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "xqc",
+        "xqcow",
+        "felix"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_mizkif",
+        "ent_adinross",
+        "ent_hasanabi",
+        "ent_trainwreckstv"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_hasanabi",
+      "display_name": "HasanAbi",
+      "twitch_login": "hasanabi",
+      "twitch_user_id": "207813352",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0347a9aa-e396-49a5-b0f1-31261704bab8-profile_image-300x300.jpeg",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "hasan",
+        "hasanabi",
+        "hasan piker"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_asmongold",
+        "ent_xqc"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_asmongold",
+      "display_name": "Asmongold",
+      "twitch_login": "asmongold",
+      "twitch_user_id": "26261471",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/asmongold-profile_image-f7ddcbd0332f5d28-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [
+        {
+          "twitch_login": "zackrawrr",
+          "twitch_user_id": "552120296",
+          "display_name": "zackrawrr",
+          "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a9ce83ba-c0bd-49cc-83bd-9d17647a211a-profile_image-300x300.png"
+        }
+      ],
+      "aliases": [
+        "asmongold",
+        "asmon",
+        "zack",
+        "zackrawrr"
+      ],
+      "circle": "otk",
+      "org_mates": [
+        "ent_mizkif",
+        "ent_nmplol",
+        "ent_esfandtv",
+        "ent_emiru",
+        "ent_extraemily"
+      ],
+      "rivals": [
+        "ent_tectone",
+        "ent_hasanabi",
+        "ent_mizkif",
+        "ent_piratesoftware"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_kaicenat",
+      "display_name": "KaiCenat",
+      "twitch_login": "kaicenat",
+      "twitch_user_id": "641972806",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/bf6a04cf-3f44-4986-8eed-5c36bfad542b-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "kai",
+        "kaicenat",
+        "kai cenat"
+      ],
+      "circle": "amp",
+      "org_mates": [
+        "ent_dukedennis",
+        "ent_agent00",
+        "ent_fanum"
+      ],
+      "rivals": [
+        "ent_adinross"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_dukedennis",
+      "display_name": "Duke",
+      "twitch_login": "duke",
+      "twitch_user_id": "117583640",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/18255aea-40af-4381-9054-47b6c358e1a7-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "duke",
+        "duke dennis",
+        "dukedennis"
+      ],
+      "circle": "amp",
+      "org_mates": [
+        "ent_kaicenat",
+        "ent_agent00",
+        "ent_fanum"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_agent00",
+      "display_name": "Agent00",
+      "twitch_login": "agent00",
+      "twitch_user_id": "90222258",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a83b628d80bcbe4f-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "agent",
+        "agent00"
+      ],
+      "circle": "amp",
+      "org_mates": [
+        "ent_kaicenat",
+        "ent_dukedennis",
+        "ent_fanum"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_fanum",
+      "display_name": "Fanum",
+      "twitch_login": "fanum",
+      "twitch_user_id": "139251406",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/276ceeb1-3553-4874-ae99-fc0b448ca6e0-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "fanum"
+      ],
+      "circle": "amp",
+      "org_mates": [
+        "ent_kaicenat",
+        "ent_dukedennis",
+        "ent_agent00"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_mizkif",
+      "display_name": "Mizkif",
+      "twitch_login": "mizkif",
+      "twitch_user_id": "94753024",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0b0601ac-1ec9-4d63-89a4-f8d3d14e6e78-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "miz",
+        "mizkif"
+      ],
+      "circle": "otk",
+      "org_mates": [
+        "ent_asmongold",
+        "ent_nmplol",
+        "ent_esfandtv",
+        "ent_emiru",
+        "ent_extraemily"
+      ],
+      "rivals": [
+        "ent_emiru",
+        "ent_asmongold",
+        "ent_xqc",
+        "ent_nmplol"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_nmplol",
+      "display_name": "Nmplol",
+      "twitch_login": "nmplol",
+      "twitch_user_id": "21841789",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4d9bf96-311d-487a-b5eb-9f9a94e0f795-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "nmp",
+        "nmplol",
+        "nick"
+      ],
+      "circle": "otk",
+      "org_mates": [
+        "ent_asmongold",
+        "ent_mizkif",
+        "ent_esfandtv",
+        "ent_emiru",
+        "ent_extraemily"
+      ],
+      "rivals": [
+        "ent_mizkif",
+        "ent_emiru"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_esfandtv",
+      "display_name": "EsfandTV",
+      "twitch_login": "esfandtv",
+      "twitch_user_id": "38746172",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/476ee93d-66a6-4e57-b3a9-db1ceb168ad8-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "esfand",
+        "esfandtv"
+      ],
+      "circle": "otk",
+      "org_mates": [
+        "ent_asmongold",
+        "ent_mizkif",
+        "ent_nmplol",
+        "ent_emiru",
+        "ent_extraemily"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_emiru",
+      "display_name": "Emiru",
+      "twitch_login": "emiru",
+      "twitch_user_id": "91067577",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c9f74581-c0e8-4638-8629-51dbfe401335-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "emiru"
+      ],
+      "circle": "otk",
+      "org_mates": [
+        "ent_asmongold",
+        "ent_mizkif",
+        "ent_nmplol",
+        "ent_esfandtv",
+        "ent_extraemily"
+      ],
+      "rivals": [
+        "ent_mizkif",
+        "ent_nmplol"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_extraemily",
+      "display_name": "ExtraEmily",
+      "twitch_login": "extraemily",
+      "twitch_user_id": "517475551",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/4d2f4f20-4dba-4866-8a41-542378cb7089-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "extra emily",
+        "extraemily",
+        "emily"
+      ],
+      "circle": "otk",
+      "org_mates": [
+        "ent_asmongold",
+        "ent_mizkif",
+        "ent_nmplol",
+        "ent_esfandtv",
+        "ent_emiru"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_cinna",
+      "display_name": "Cinna",
+      "twitch_login": "cinna",
+      "twitch_user_id": "204730616",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f4e390c8-8f48-4081-b605-475b344fd3aa-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "cinna"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_pokimane",
+      "display_name": "pokimane",
+      "twitch_login": "pokimane",
+      "twitch_user_id": "44445592",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/912232e8-9e53-4fb7-aac4-14aed07869ca-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "poki",
+        "pokimane"
+      ],
+      "circle": "offlinetv",
+      "org_mates": [
+        "ent_disguisedtoast",
+        "ent_sykkuno",
+        "ent_fuslie",
+        "ent_quarterjade"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_disguisedtoast",
+      "display_name": "DisguisedToast",
+      "twitch_login": "disguisedtoast",
+      "twitch_user_id": "87204022",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/875051f0-fd79-409f-bd1c-5a1eac2f7684-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "toast",
+        "disguised toast",
+        "disguisedtoast"
+      ],
+      "circle": "offlinetv",
+      "org_mates": [
+        "ent_pokimane",
+        "ent_sykkuno",
+        "ent_fuslie",
+        "ent_quarterjade"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_sykkuno",
+      "display_name": "Sykkuno",
+      "twitch_login": "sykkuno",
+      "twitch_user_id": "26154978",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/feea7bcc-6e6c-489d-9a58-20058fc8be7a-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "sykkuno",
+        "sykk"
+      ],
+      "circle": "offlinetv",
+      "org_mates": [
+        "ent_pokimane",
+        "ent_disguisedtoast",
+        "ent_fuslie",
+        "ent_quarterjade"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_fuslie",
+      "display_name": "fuslie",
+      "twitch_login": "fuslie",
+      "twitch_user_id": "83402203",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/01446d6a-1841-465f-9664-d92b8704b870-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "fuslie",
+        "leslie"
+      ],
+      "circle": "offlinetv",
+      "org_mates": [
+        "ent_pokimane",
+        "ent_disguisedtoast",
+        "ent_sykkuno",
+        "ent_quarterjade"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_quarterjade",
+      "display_name": "QuarterJade",
+      "twitch_login": "quarterjade",
+      "twitch_user_id": "173758090",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7bd8e322-520a-4114-8c8b-28e0cba80e2f-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "quarterjade",
+        "jade"
+      ],
+      "circle": "offlinetv",
+      "org_mates": [
+        "ent_pokimane",
+        "ent_disguisedtoast",
+        "ent_sykkuno",
+        "ent_fuslie"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_valkyrae",
+      "display_name": "Valkyrae",
+      "twitch_login": "valkyrae",
+      "twitch_user_id": "79615025",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1507999-a5ea-4dd1-911c-63fc493894e6-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "rae",
+        "valkyrae"
+      ],
+      "circle": "100thieves",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_ludwig",
+      "display_name": "Ludwig",
+      "twitch_login": "ludwig",
+      "twitch_user_id": "40934651",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/bde8aaf5-35d4-4503-9797-842401da900f-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "ludwig"
+      ],
+      "circle": "ludwig_circle",
+      "org_mates": [
+        "ent_qtcinderella",
+        "ent_willneff",
+        "ent_austinshow",
+        "ent_maya"
+      ],
+      "rivals": [
+        "ent_hasanabi",
+        "ent_mizkif"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_qtcinderella",
+      "display_name": "QTCinderella",
+      "twitch_login": "qtcinderella",
+      "twitch_user_id": "247808909",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/051f2eb6-fac4-4921-bf65-b87f2177939c-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "qt",
+        "qtcinderella",
+        "qt cinderella"
+      ],
+      "circle": "ludwig_circle",
+      "org_mates": [
+        "ent_ludwig",
+        "ent_willneff",
+        "ent_austinshow",
+        "ent_maya"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_willneff",
+      "display_name": "willneff",
+      "twitch_login": "willneff",
+      "twitch_user_id": "122888997",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0526935c-5783-4590-8dc1-16445842633d-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "will",
+        "willneff",
+        "will neff"
+      ],
+      "circle": "ludwig_circle",
+      "org_mates": [
+        "ent_ludwig",
+        "ent_qtcinderella",
+        "ent_austinshow",
+        "ent_maya"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_austinshow",
+      "display_name": "AustinShow",
+      "twitch_login": "austinshow",
+      "twitch_user_id": "40197643",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e894c05-6131-4414-bf01-a65e9f88b13a-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "austin",
+        "austinshow",
+        "austin show"
+      ],
+      "circle": "ludwig_circle",
+      "org_mates": [
+        "ent_ludwig",
+        "ent_qtcinderella",
+        "ent_willneff",
+        "ent_maya"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_maya",
+      "display_name": "Maya",
+      "twitch_login": "maya",
+      "twitch_user_id": "235835559",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/42b93509-a232-452f-ae01-2051ad6ab1fc-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "maya",
+        "maya higa",
+        "mayahiga"
+      ],
+      "circle": "ludwig_circle",
+      "org_mates": [
+        "ent_ludwig",
+        "ent_qtcinderella",
+        "ent_willneff",
+        "ent_austinshow"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_plaqueboymax",
+      "display_name": "PlaqueBoyMax",
+      "twitch_login": "plaqueboymax",
+      "twitch_user_id": "672238954",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/74babdb6-c8ab-46a9-b9ee-911409344a47-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "plaqueboymax",
+        "plaqueboy",
+        "max"
+      ],
+      "circle": "faze",
+      "org_mates": [
+        "ent_stableronaldo",
+        "ent_lacy",
+        "ent_jasontheween",
+        "ent_adapt",
+        "ent_sketch"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_stableronaldo",
+      "display_name": "stableronaldo",
+      "twitch_login": "stableronaldo",
+      "twitch_user_id": "246450563",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3636316f-9a59-4e3f-ad06-bb6519fef65c-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "stableronaldo",
+        "ron",
+        "stable ronaldo"
+      ],
+      "circle": "faze",
+      "org_mates": [
+        "ent_plaqueboymax",
+        "ent_lacy",
+        "ent_jasontheween",
+        "ent_adapt",
+        "ent_sketch"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_lacy",
+      "display_name": "Lacy",
+      "twitch_login": "lacy",
+      "twitch_user_id": "494543675",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/48487d3b-e713-4a49-ad35-dec6ab7d690e-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "lacy"
+      ],
+      "circle": "faze",
+      "org_mates": [
+        "ent_plaqueboymax",
+        "ent_stableronaldo",
+        "ent_jasontheween",
+        "ent_adapt",
+        "ent_sketch"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_jasontheween",
+      "display_name": "jasontheween",
+      "twitch_login": "jasontheween",
+      "twitch_user_id": "107117952",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a04be2b0-9cc1-403c-a4b0-47b32d1fe640-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "jason",
+        "jasontheween",
+        "jason the ween"
+      ],
+      "circle": "faze",
+      "org_mates": [
+        "ent_plaqueboymax",
+        "ent_stableronaldo",
+        "ent_lacy",
+        "ent_adapt",
+        "ent_sketch"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_adapt",
+      "display_name": "Adapt",
+      "twitch_login": "adapt",
+      "twitch_user_id": "211234859",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3799fbb2-e701-4ae9-9a48-48214d31579b-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "adapt"
+      ],
+      "circle": "faze",
+      "org_mates": [
+        "ent_plaqueboymax",
+        "ent_stableronaldo",
+        "ent_lacy",
+        "ent_jasontheween",
+        "ent_sketch"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_sketch",
+      "display_name": "thesketchreal",
+      "twitch_login": "thesketchreal",
+      "twitch_user_id": "917774995",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3a920e39-cf55-420b-8dc2-225fb48f43c8-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "sketch",
+        "thesketchreal"
+      ],
+      "circle": "faze",
+      "org_mates": [
+        "ent_plaqueboymax",
+        "ent_stableronaldo",
+        "ent_lacy",
+        "ent_jasontheween",
+        "ent_adapt"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_jynxzi",
+      "display_name": "Jynxzi",
+      "twitch_login": "jynxzi",
+      "twitch_user_id": "411377640",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/645d98a0-a2eb-48a3-b687-cfbc55243e4a-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "jynxzi"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_caseoh",
+      "display_name": "caseoh_",
+      "twitch_login": "caseoh_",
+      "twitch_user_id": "267160288",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ef28ba12-c8ed-46d4-838b-a4c95ef5b469-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "caseoh",
+        "caseoh_",
+        "case oh"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_tectone",
+      "display_name": "Tectone",
+      "twitch_login": "tectone",
+      "twitch_user_id": "27717340",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d78010b4-516e-4858-9d7a-2e5df6750d69-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "tectone",
+        "tec"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_asmongold"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_sodapoppin",
+      "display_name": "sodapoppin",
+      "twitch_login": "sodapoppin",
+      "twitch_user_id": "26301881",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc7b15b2-e400-4e74-8c8b-2ad3725e5770-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "soda",
+        "sodapoppin"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_erobb221",
+      "display_name": "erobb221",
+      "twitch_login": "erobb221",
+      "twitch_user_id": "96858382",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3e45c185-77d9-4e1d-aa5c-6b1f2c7eda18-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "erobb",
+        "erobb221"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_forsen",
+      "display_name": "forsen",
+      "twitch_login": "forsen",
+      "twitch_user_id": "22484632",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/forsen-profile_image-48b43e1e4f54b5c8-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "forsen"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_xqc"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_tyler1",
+      "display_name": "loltyler1",
+      "twitch_login": "loltyler1",
+      "twitch_user_id": "51496027",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f3591dbe4ee3d94b-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "tyler1",
+        "loltyler1",
+        "tyler"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_caedrel",
+      "display_name": "Caedrel",
+      "twitch_login": "caedrel",
+      "twitch_user_id": "92038375",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/483a37ac-58fd-4e2f-8dc3-2c68a0164112-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "caedrel"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_shroud",
+      "display_name": "shroud",
+      "twitch_login": "shroud",
+      "twitch_user_id": "37402112",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c754eebf-745b-4e0a-814a-10bcaecaabbc-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "shroud"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_summit1g",
+      "display_name": "summit1g",
+      "twitch_login": "summit1g",
+      "twitch_user_id": "26490481",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/99aa4739-21d6-40af-86ae-4b4d3457fce4-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "summit",
+        "summit1g"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_tarik",
+      "display_name": "tarik",
+      "twitch_login": "tarik",
+      "twitch_user_id": "36340781",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f04d2a14-8d63-4cd5-a469-7ec2cd6e5ce3-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "tarik"
+      ],
+      "circle": "sentinels",
+      "org_mates": [
+        "ent_tenz"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_tenz",
+      "display_name": "TenZ",
+      "twitch_login": "tenz",
+      "twitch_user_id": "70225218",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dfb5c790-5ea6-4543-bc2b-0f5f79b1f959-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "tenz"
+      ],
+      "circle": "sentinels",
+      "org_mates": [
+        "ent_tarik"
+      ],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_cyr",
+      "display_name": "CYR",
+      "twitch_login": "cyr",
+      "twitch_user_id": "37522866",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/41b88ab3-4624-4054-a60a-464ecb49af24-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "cyr"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_knut",
+      "display_name": "Knut",
+      "twitch_login": "knut",
+      "twitch_user_id": "43494917",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b93ea99-2dbd-4898-ac3a-a261bcad553b-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "knut"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_wakewilder",
+      "display_name": "wakewilder",
+      "twitch_login": "wakewilder",
+      "twitch_user_id": "526832402",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec99a97b-cbd9-4c58-b0f1-09a7df7c3020-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "wake",
+        "wakewilder"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_lacari",
+      "display_name": "Lacari",
+      "twitch_login": "lacari",
+      "twitch_user_id": "29400754",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/lacari-profile_image-decef76ca583dfaa-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "lacari"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_moonmoon",
+      "display_name": "MOONMOON",
+      "twitch_login": "moonmoon",
+      "twitch_user_id": "121059319",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3973e918fe7cc8c8-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "moonmoon",
+        "moon"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_northernlion",
+      "display_name": "Northernlion",
+      "twitch_login": "northernlion",
+      "twitch_user_id": "14371185",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e593335-c2f3-4227-bc0d-34634472cf0f-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "northernlion",
+        "nl",
+        "ryan"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_paymoneywubby",
+      "display_name": "PaymoneyWubby",
+      "twitch_login": "paymoneywubby",
+      "twitch_user_id": "38251312",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6624a175-5e4c-4d12-aaeb-993810378640-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "wubby",
+        "paymoneywubby"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_moistcr1tikal",
+      "display_name": "moistcr1tikal",
+      "twitch_login": "moistcr1tikal",
+      "twitch_user_id": "132230344",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/df6f775d-8794-4cbe-aa85-dbdc72975696-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [
+        {
+          "twitch_login": "penguinz0",
+          "twitch_user_id": "23097845",
+          "display_name": "penguinz0",
+          "profile_image_url": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-300x300.png"
+        }
+      ],
+      "aliases": [
+        "moist",
+        "moistcr1tikal",
+        "charlie",
+        "penguinz0",
+        "cr1tikal"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_piratesoftware"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_piratesoftware",
+      "display_name": "PirateSoftware",
+      "twitch_login": "piratesoftware",
+      "twitch_user_id": "151368796",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9a1edcb1-7d62-48ab-b071-1ef64ab0f629-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "pirate software",
+        "piratesoftware",
+        "thor"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_moistcr1tikal",
+        "ent_asmongold"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_quin69",
+      "display_name": "Quin69",
+      "twitch_login": "quin69",
+      "twitch_user_id": "56649026",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f5addde-fd0d-4a10-82a9-ea91ebb17f8d-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "quin",
+        "quin69"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_cohhcarnage",
+      "display_name": "CohhCarnage",
+      "twitch_login": "cohhcarnage",
+      "twitch_user_id": "26610234",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148c3b8a-a78b-4139-a429-7d3d90ce8a27-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "cohh",
+        "cohhcarnage"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_lirik",
+      "display_name": "LIRIK",
+      "twitch_login": "lirik",
+      "twitch_user_id": "23161357",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38e925fc-0b07-4e1e-82e2-6639e01344f3-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "lirik"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_dansgaming",
+      "display_name": "DansGaming",
+      "twitch_login": "dansgaming",
+      "twitch_user_id": "7236692",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e24cc95d-3c14-4dde-a29b-4674fdffa7f9-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "dansgaming",
+        "dan"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_timthetatman",
+      "display_name": "TimTheTatman",
+      "twitch_login": "timthetatman",
+      "twitch_user_id": "36769016",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7dcd89d5-6700-4b05-b9c9-c7dac61c32db-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "tim",
+        "timthetatman",
+        "timthetat"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_nickmercs",
+      "display_name": "NICKMERCS",
+      "twitch_login": "nickmercs",
+      "twitch_user_id": "15564828",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b04e20be-6c0b-4379-b163-7f9a928e03f0-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "nickmercs",
+        "nick mercs",
+        "nick"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_clix",
+      "display_name": "Clix",
+      "twitch_login": "clix",
+      "twitch_user_id": "233300375",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f700cd74-e74c-42a4-ba5b-18efb486eb92-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "clix"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_adinross",
+      "display_name": "AdinRoss",
+      "twitch_login": "adinross",
+      "twitch_user_id": "59299632",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/10c197cb-295f-4d40-8a6c-26a0a5da22ee-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "adin",
+        "adin ross",
+        "adinross"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_xqc",
+        "ent_kaicenat"
+      ],
+      "ring": 1
+    },
+    {
+      "canonical_id": "ent_trainwreckstv",
+      "display_name": "Trainwreckstv",
+      "twitch_login": "trainwreckstv",
+      "twitch_user_id": "71190292",
+      "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1f47965f-7961-4b64-ad6f-71808d7d7fe9-profile_image-300x300.png",
+      "broadcaster_type": "partner",
+      "alt_channels": [],
+      "aliases": [
+        "trainwrecks",
+        "train",
+        "trainwreckstv"
+      ],
+      "circle": "independent",
+      "org_mates": [],
+      "rivals": [
+        "ent_xqc"
+      ],
+      "ring": 1
+    }
+  ]
+}

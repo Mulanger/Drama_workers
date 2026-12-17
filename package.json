@@ -1,0 +1,30 @@
+{
+  "name": "drama-workers",
+  "private": true,
+  "version": "0.1.0",
+  "description": "receipts. Twitch backend workers: Bot A listener, heat engine, Bot B media worker, Overseer and Radar.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/core",
+    "services/bot-a",
+    "services/overseer"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "sync-entities": "tsx scripts/sync-entities.ts",
+    "build": "tsc -b"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "eslint": "^9.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.1",
+    "vitest": "^2.1.8"
+  }
+}
