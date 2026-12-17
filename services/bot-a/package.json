@@ -1,0 +1,13 @@
+{
+  "name": "@receipts/bot-a",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@receipts/core": "0.1.0"
+  }
+}

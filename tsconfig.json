@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "services/bot-a" },
+    { "path": "services/overseer" }
+  ]
+}
